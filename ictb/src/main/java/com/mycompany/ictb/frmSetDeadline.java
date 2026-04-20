@@ -82,7 +82,7 @@ public class frmSetDeadline extends javax.swing.JFrame {
     Timestamp deadline = Timestamp.valueOf(input);
 
     // 3. Connect to Database (Replace 'your_db' with your actual DB name)
-    Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/deadline_settings", "root", "");
+    Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/"+ "ictb", "root", "");
     
     // 4. Prepare the SQL Statement
     String sql = "UPDATE deadline_settings SET deadline_time = ? WHERE id = 1";
